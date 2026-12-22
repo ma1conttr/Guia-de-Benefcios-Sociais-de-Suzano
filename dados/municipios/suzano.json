@@ -1,1 +1,321 @@
-{"nome": "Suzano", "beneficios": [], "atendimentos": []}
+{
+  "nome": "Suzano",
+  "beneficios": [
+    {
+      "id": "beneficios-eventuais",
+      "nome": "Benefícios eventuais",
+      "esfera": "municipal",
+      "categorias": [
+        "assistencia-social",
+        "familias"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "Prefeitura de Suzano — Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "descricao": "Provisões suplementares e temporárias para nascimento, morte, vulnerabilidade temporária e calamidade pública. A concessão depende de solicitação e avaliação técnica conforme regulamentação municipal.",
+      "finalidade": "Provisões suplementares e temporárias para nascimento, morte, vulnerabilidade temporária e calamidade pública. A concessão depende de solicitação e avaliação técnica conforme regulamentação municipal.",
+      "publicoAlvo": "Moradores de Suzano que enfrentem contingências sociais e atendam aos critérios municipais.",
+      "elegibilidade": [],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a página oficial vinculada e procure o CRAS, CREAS ou serviço indicado para orientação sobre acesso e critérios atuais."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "Prefeitura de Suzano",
+          "documento": "Benefícios Eventuais",
+          "url": "https://suzano.sp.gov.br/assistencia-e-desenvolvimento-social/beneficios-eventuais-auxilio-funeral-auxilio-vulnerabilidade-auxilio-natalidade/",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    },
+    {
+      "id": "apoio-alimentar",
+      "nome": "Auxílio ou apoio alimentar",
+      "esfera": "municipal",
+      "categorias": [
+        "alimentacao",
+        "assistencia-social"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "Prefeitura de Suzano — Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "descricao": "A Prefeitura mantém planejamento de segurança alimentar, mas não foi localizada confirmação oficial suficiente de um benefício municipal específico com esse nome, critérios e forma de concessão.",
+      "finalidade": "A Prefeitura mantém planejamento de segurança alimentar, mas não foi localizada confirmação oficial suficiente de um benefício municipal específico com esse nome, critérios e forma de concessão.",
+      "publicoAlvo": "Informação pendente; confirme a oferta e os critérios com a Secretaria ou o CRAS.",
+      "elegibilidade": [],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a página oficial vinculada e procure o CRAS, CREAS ou serviço indicado para orientação sobre acesso e critérios atuais."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "Prefeitura de Suzano",
+          "documento": "Secretaria de Assistência e Desenvolvimento Social",
+          "url": "https://suzano.sp.gov.br/assistencia-e-desenvolvimento-social/",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "pendente",
+      "revisarAte": "2027-03-22"
+    },
+    {
+      "id": "cras-cadunico",
+      "nome": "CRAS e atendimento do Cadastro Único",
+      "esfera": "municipal",
+      "categorias": [
+        "assistencia-social",
+        "familias"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "Prefeitura de Suzano — Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "descricao": "Unidades de referência da proteção social básica que acolhem, orientam, acompanham famílias e encaminham para serviços; a Prefeitura informa atendimento do Cadastro Único nas unidades.",
+      "finalidade": "Unidades de referência da proteção social básica que acolhem, orientam, acompanham famílias e encaminham para serviços; a Prefeitura informa atendimento do Cadastro Único nas unidades.",
+      "publicoAlvo": "Famílias e indivíduos que procurem orientação da assistência social em Suzano.",
+      "elegibilidade": [],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a página oficial vinculada e procure o CRAS, CREAS ou serviço indicado para orientação sobre acesso e critérios atuais."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "Prefeitura de Suzano",
+          "documento": "CRAS — unidades e contatos",
+          "url": "https://suzano.sp.gov.br/assistencia-e-desenvolvimento-social/cras-centro-de-referencia-da-assistencia-social/",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    },
+    {
+      "id": "paif",
+      "nome": "PAIF — Serviço de Proteção e Atendimento Integral à Família",
+      "esfera": "municipal",
+      "categorias": [
+        "assistencia-social",
+        "familias"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "Prefeitura de Suzano — Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "descricao": "Trabalho social continuado com famílias para fortalecer vínculos, prevenir vulnerabilidades e ampliar o acesso a direitos, desenvolvido no CRAS.",
+      "finalidade": "Trabalho social continuado com famílias para fortalecer vínculos, prevenir vulnerabilidades e ampliar o acesso a direitos, desenvolvido no CRAS.",
+      "publicoAlvo": "Famílias acompanhadas ou referenciadas pela proteção social básica.",
+      "elegibilidade": [],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a página oficial vinculada e procure o CRAS, CREAS ou serviço indicado para orientação sobre acesso e critérios atuais."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "Prefeitura de Suzano",
+          "documento": "PAIF — Programa de Atenção Integral à Família",
+          "url": "https://suzano.sp.gov.br/assistencia-e-desenvolvimento-social/paif-programa-de-atencao-integral-a-familia/",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    },
+    {
+      "id": "creas",
+      "nome": "CREAS e atendimento especializado",
+      "esfera": "municipal",
+      "categorias": [
+        "assistencia-social",
+        "familias"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "Prefeitura de Suzano — Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "descricao": "Atendimento especializado da proteção social a pessoas e famílias em situação de risco pessoal ou social e violação de direitos.",
+      "finalidade": "Atendimento especializado da proteção social a pessoas e famílias em situação de risco pessoal ou social e violação de direitos.",
+      "publicoAlvo": "Pessoas e famílias que necessitem de proteção social especial, conforme avaliação e fluxo do serviço.",
+      "elegibilidade": [],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a página oficial vinculada e procure o CRAS, CREAS ou serviço indicado para orientação sobre acesso e critérios atuais."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "Prefeitura de Suzano",
+          "documento": "CREAS",
+          "url": "https://suzano.sp.gov.br/assistencia-e-desenvolvimento-social/creas-2/",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    },
+    {
+      "id": "scfv",
+      "nome": "Serviço de Convivência e Fortalecimento de Vínculos (SCFV)",
+      "esfera": "municipal",
+      "categorias": [
+        "assistencia-social",
+        "familias",
+        "pessoa-idosa"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "Prefeitura de Suzano — Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "descricao": "Serviço em grupos, organizado por ciclos de vida, que complementa o trabalho com famílias, fortalece vínculos e busca prevenir situações de risco.",
+      "finalidade": "Serviço em grupos, organizado por ciclos de vida, que complementa o trabalho com famílias, fortalece vínculos e busca prevenir situações de risco.",
+      "publicoAlvo": "Crianças, adolescentes, jovens, adultos e pessoas idosas, conforme oferta conveniada e disponibilidade.",
+      "elegibilidade": [],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a página oficial vinculada e procure o CRAS, CREAS ou serviço indicado para orientação sobre acesso e critérios atuais."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "Prefeitura de Suzano",
+          "documento": "Serviços de Proteção Básica e SCFV",
+          "url": "https://suzano.sp.gov.br/assistencia-e-desenvolvimento-social/servicos-de-protecao-basica/",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    },
+    {
+      "id": "abordagem-social",
+      "nome": "Serviço Especializado em Abordagem Social",
+      "esfera": "municipal",
+      "categorias": [
+        "assistencia-social"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "Prefeitura de Suzano — Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "descricao": "Serviço de busca ativa e abordagem social nas ruas, ligado ao CREAS, que busca ampliar o acesso à rede de serviços e a direitos.",
+      "finalidade": "Serviço de busca ativa e abordagem social nas ruas, ligado ao CREAS, que busca ampliar o acesso à rede de serviços e a direitos.",
+      "publicoAlvo": "Pessoas em situação de rua ou com direitos violados que precisem de abordagem e encaminhamento.",
+      "elegibilidade": [],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a página oficial vinculada e procure o CRAS, CREAS ou serviço indicado para orientação sobre acesso e critérios atuais."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "Prefeitura de Suzano",
+          "documento": "Serviço Especializado em Abordagem Social",
+          "url": "https://suzano.sp.gov.br/assistencia-e-desenvolvimento-social/abordagem-social/",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    },
+    {
+      "id": "acolhimento-institucional",
+      "nome": "Acolhimento institucional",
+      "esfera": "municipal",
+      "categorias": [
+        "assistencia-social"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "Prefeitura de Suzano — Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "descricao": "A rede municipal divulga serviços conveniados de proteção social especial de alta complexidade, incluindo modalidades de acolhimento institucional. O encaminhamento depende da necessidade e do fluxo do serviço.",
+      "finalidade": "A rede municipal divulga serviços conveniados de proteção social especial de alta complexidade, incluindo modalidades de acolhimento institucional. O encaminhamento depende da necessidade e do fluxo do serviço.",
+      "publicoAlvo": "Pessoas que necessitem de proteção integral e acolhimento, conforme avaliação e critérios aplicáveis.",
+      "elegibilidade": [],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a página oficial vinculada e procure o CRAS, CREAS ou serviço indicado para orientação sobre acesso e critérios atuais."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "Prefeitura de Suzano",
+          "documento": "Serviços de Proteção Social Especial e acolhimento",
+          "url": "https://suzano.sp.gov.br/assistencia-e-desenvolvimento-social/servicos-de-protecao-social-especial-alta-complexidade/",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    },
+    {
+      "id": "atendimento-idosos-pcd",
+      "nome": "Atendimento domiciliar à pessoa idosa e à pessoa com deficiência",
+      "esfera": "municipal",
+      "categorias": [
+        "assistencia-social",
+        "pessoa-idosa",
+        "pessoa-com-deficiencia"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "Prefeitura de Suzano — Secretaria Municipal de Assistência e Desenvolvimento Social",
+      "descricao": "A rede municipal divulga serviço de visita domiciliar para pessoas idosas e pessoas com deficiência em situação de vulnerabilidade ou baixa mobilidade, com orientação e encaminhamentos.",
+      "finalidade": "A rede municipal divulga serviço de visita domiciliar para pessoas idosas e pessoas com deficiência em situação de vulnerabilidade ou baixa mobilidade, com orientação e encaminhamentos.",
+      "publicoAlvo": "Pessoas idosas ou com deficiência e famílias em vulnerabilidade ou baixa mobilidade, após avaliação do serviço.",
+      "elegibilidade": [],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a página oficial vinculada e procure o CRAS, CREAS ou serviço indicado para orientação sobre acesso e critérios atuais."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "Prefeitura de Suzano",
+          "documento": "Serviços de Proteção Básica — visita domiciliar",
+          "url": "https://suzano.sp.gov.br/assistencia-e-desenvolvimento-social/servicos-de-protecao-basica/",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    }
+  ],
+  "atendimentos": []
+}
