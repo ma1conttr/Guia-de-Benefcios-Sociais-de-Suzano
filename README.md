@@ -4,7 +4,7 @@
 
 ## 🌐 Acesse o site
 
-### [➡️ Abrir o Guia de Benefícios Sociais de Suzano](https://ma1conttr.github.io/Portal-de-benef-cios---Suzano-governamentais-/)
+### [➡️ Abrir o Guia de Benefícios Sociais de Suzano](https://ma1conttr.github.io/Guia-de-Benefcios-Sociais-de-Suzano/)
 
 O site pode ser aberto no celular ou computador. Dentro de cada informação, consulte os links oficiais para conferir regras, requisitos e formas de atendimento.
 
@@ -19,7 +19,7 @@ Os critérios podem mudar. A concessão dos benefícios federais é feita pelo �
 
 ## Como consultar
 
-1. Abra o [site do guia](https://ma1conttr.github.io/Portal-de-benef-cios---Suzano-governamentais-/).
+1. Abra o [site do guia](https://ma1conttr.github.io/Guia-de-Benefcios-Sociais-de-Suzano/).
 2. Escolha o benefício ou serviço que deseja conhecer.
 3. Use os links de fonte oficial indicados no conteúdo para confirmar os requisitos atuais.
 4. Para atendimento em Suzano, confira os canais da [Prefeitura de Suzano](https://suzano.sp.gov.br/).
