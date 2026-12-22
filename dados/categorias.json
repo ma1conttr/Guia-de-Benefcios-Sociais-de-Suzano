@@ -1,0 +1,13 @@
+[
+  {"id": "assistencia-social", "nome": "Assistência social"},
+  {"id": "transferencia-de-renda", "nome": "Transferência de renda"},
+  {"id": "alimentacao", "nome": "Alimentação e segurança alimentar"},
+  {"id": "moradia", "nome": "Habitação e moradia"},
+  {"id": "saude", "nome": "Saúde"},
+  {"id": "educacao", "nome": "Educação"},
+  {"id": "trabalho", "nome": "Trabalho e emprego"},
+  {"id": "transporte", "nome": "Transporte e mobilidade"},
+  {"id": "pessoa-idosa", "nome": "Direitos da pessoa idosa"},
+  {"id": "pessoa-com-deficiencia", "nome": "Direitos da pessoa com deficiência"},
+  {"id": "familias", "nome": "Crianças, adolescentes e famílias"}
+]
