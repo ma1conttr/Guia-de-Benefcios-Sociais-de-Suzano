@@ -1,1 +1,449 @@
-{"beneficios": []}
+{
+  "beneficios": [
+    {
+      "id": "bolsa-familia",
+      "nome": "Bolsa Família",
+      "esfera": "federal",
+      "categorias": [
+        "transferencia-de-renda",
+        "familias"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "MDS",
+      "descricao": "Transferência de renda condicionada para famílias em situação de pobreza, conforme as regras vigentes.",
+      "finalidade": "Transferência de renda condicionada para famílias em situação de pobreza, conforme as regras vigentes.",
+      "publicoAlvo": "",
+      "elegibilidade": [
+        "Famílias que atendam aos critérios atuais de renda e demais regras do programa."
+      ],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a fonte oficial e os canais responsáveis para conhecer os requisitos e o procedimento atual."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "MDS",
+          "documento": "Bolsa Família",
+          "url": "https://www.gov.br/mds/pt-br/acoes-e-programas/bolsa-familia",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    },
+    {
+      "id": "bpc-loas",
+      "nome": "Benefício de Prestação Continuada (BPC/LOAS)",
+      "esfera": "federal",
+      "categorias": [
+        "assistencia-social",
+        "pessoa-idosa",
+        "pessoa-com-deficiencia"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "INSS / MDS",
+      "descricao": "Benefício assistencial de um salário mínimo mensal para pessoa idosa com 65 anos ou mais ou pessoa com deficiência que cumpra os requisitos legais. Não é aposentadoria e não exige contribuição ao INSS.",
+      "finalidade": "Benefício assistencial de um salário mínimo mensal para pessoa idosa com 65 anos ou mais ou pessoa com deficiência que cumpra os requisitos legais. Não é aposentadoria e não exige contribuição ao INSS.",
+      "publicoAlvo": "",
+      "elegibilidade": [
+        "Pessoa idosa com 65 anos ou mais ou pessoa com deficiência; Cadastro Único e critérios de renda e avaliação aplicáveis."
+      ],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a fonte oficial e os canais responsáveis para conhecer os requisitos e o procedimento atual."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "INSS / MDS",
+          "documento": "BPC/LOAS — INSS",
+          "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/beneficios-assistenciais/beneficio-assistencial-a-pessoa-com-deficiencia-bpc-loas",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    },
+    {
+      "id": "gas-do-povo",
+      "nome": "Gás do Povo",
+      "esfera": "federal",
+      "categorias": [
+        "assistencia-social",
+        "familias"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "MDS",
+      "descricao": "Programa federal de acesso ao gás de cozinha destinado a famílias elegíveis, conforme as regras e a implementação vigentes.",
+      "finalidade": "Programa federal de acesso ao gás de cozinha destinado a famílias elegíveis, conforme as regras e a implementação vigentes.",
+      "publicoAlvo": "",
+      "elegibilidade": [
+        "Famílias que cumpram os critérios atuais publicados pelo MDS."
+      ],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a fonte oficial e os canais responsáveis para conhecer os requisitos e o procedimento atual."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "MDS",
+          "documento": "Gás do Povo",
+          "url": "https://www.gov.br/mds/pt-br/acoes-e-programas/gas-do-povo",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    },
+    {
+      "id": "tarifa-social-energia",
+      "nome": "Tarifa Social de Energia Elétrica",
+      "esfera": "federal",
+      "categorias": [
+        "assistencia-social",
+        "familias"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "ANEEL / distribuidora de energia",
+      "descricao": "Desconto na tarifa de energia elétrica para unidades consumidoras que atendam às regras federais.",
+      "finalidade": "Desconto na tarifa de energia elétrica para unidades consumidoras que atendam às regras federais.",
+      "publicoAlvo": "",
+      "elegibilidade": [
+        "Famílias e unidades consumidoras elegíveis conforme as regras atuais da Tarifa Social."
+      ],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a fonte oficial e os canais responsáveis para conhecer os requisitos e o procedimento atual."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "ANEEL / distribuidora de energia",
+          "documento": "Tarifa Social de Energia Elétrica",
+          "url": "https://www.gov.br/aneel/pt-br/assuntos/tarifas/tarifa-social",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    },
+    {
+      "id": "minha-casa-minha-vida",
+      "nome": "Minha Casa, Minha Vida",
+      "esfera": "federal",
+      "categorias": [
+        "moradia",
+        "familias"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "Ministério das Cidades",
+      "descricao": "Programa habitacional com modalidades e condições que variam conforme renda, financiamento e oferta disponível.",
+      "finalidade": "Programa habitacional com modalidades e condições que variam conforme renda, financiamento e oferta disponível.",
+      "publicoAlvo": "",
+      "elegibilidade": [
+        "Critérios variam de acordo com a modalidade e as regras vigentes."
+      ],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a fonte oficial e os canais responsáveis para conhecer os requisitos e o procedimento atual."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "Ministério das Cidades",
+          "documento": "Minha Casa, Minha Vida",
+          "url": "https://www.gov.br/cidades/pt-br/assuntos/mcmv",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    },
+    {
+      "id": "pe-de-meia",
+      "nome": "Pé-de-Meia",
+      "esfera": "federal",
+      "categorias": [
+        "educacao",
+        "transferencia-de-renda"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "MEC",
+      "descricao": "Incentivo financeiro-educacional destinado a estudantes elegíveis do ensino médio público, conforme as regras do programa.",
+      "finalidade": "Incentivo financeiro-educacional destinado a estudantes elegíveis do ensino médio público, conforme as regras do programa.",
+      "publicoAlvo": "",
+      "elegibilidade": [
+        "Estudantes que atendam aos critérios atuais de matrícula, frequência, cadastro e demais requisitos do MEC."
+      ],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a fonte oficial e os canais responsáveis para conhecer os requisitos e o procedimento atual."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "MEC",
+          "documento": "Pé-de-Meia",
+          "url": "https://www.gov.br/mec/pt-br/pe-de-meia",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    },
+    {
+      "id": "carteira-pessoa-idosa",
+      "nome": "Carteira da Pessoa Idosa",
+      "esfera": "federal",
+      "categorias": [
+        "transporte",
+        "pessoa-idosa"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "MDS",
+      "descricao": "Documento que permite acesso a vagas gratuitas ou desconto em transporte interestadual para pessoas idosas que atendam aos critérios legais.",
+      "finalidade": "Documento que permite acesso a vagas gratuitas ou desconto em transporte interestadual para pessoas idosas que atendam aos critérios legais.",
+      "publicoAlvo": "",
+      "elegibilidade": [
+        "Pessoa com 60 anos ou mais, renda individual de até dois salários mínimos e Cadastro Único atualizado, conforme orientação oficial."
+      ],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a fonte oficial e os canais responsáveis para conhecer os requisitos e o procedimento atual."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "MDS",
+          "documento": "Carteira da Pessoa Idosa",
+          "url": "https://www.gov.br/mds/pt-br/acoes-e-programas/suas/servicos-e-programas-1/carteira-da-pessoa-idosa",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    },
+    {
+      "id": "bolsa-verde",
+      "nome": "Bolsa Verde",
+      "esfera": "federal",
+      "categorias": [
+        "assistencia-social",
+        "transferencia-de-renda"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "Ministério do Meio Ambiente e Mudança do Clima",
+      "descricao": "Incentivo financeiro para famílias elegíveis que vivem em áreas prioritárias e contribuem para a conservação e o uso sustentável dos recursos naturais.",
+      "finalidade": "Incentivo financeiro para famílias elegíveis que vivem em áreas prioritárias e contribuem para a conservação e o uso sustentável dos recursos naturais.",
+      "publicoAlvo": "",
+      "elegibilidade": [
+        "Famílias e territórios que atendam aos requisitos e sejam selecionados segundo as regras do programa."
+      ],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a fonte oficial e os canais responsáveis para conhecer os requisitos e o procedimento atual."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "Ministério do Meio Ambiente e Mudança do Clima",
+          "documento": "Portal do Cidadão — Bolsa Verde",
+          "url": "https://bolsaverde.mma.gov.br/cidadao/",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    },
+    {
+      "id": "cadastro-unico",
+      "nome": "Cadastro Único (CadÚnico)",
+      "esfera": "federal",
+      "categorias": [
+        "assistencia-social",
+        "familias"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "MDS; atendimento descentralizado pelo município",
+      "descricao": "Cadastro que identifica famílias de baixa renda e apoia a seleção para vários programas. Estar inscrito não garante entrada automática em cada benefício.",
+      "finalidade": "Cadastro que identifica famílias de baixa renda e apoia a seleção para vários programas. Estar inscrito não garante entrada automática em cada benefício.",
+      "publicoAlvo": "",
+      "elegibilidade": [
+        "Famílias que atendam às regras de cadastro; cada programa tem critérios próprios."
+      ],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a fonte oficial e os canais responsáveis para conhecer os requisitos e o procedimento atual."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "MDS; atendimento descentralizado pelo município",
+          "documento": "Cadastro Único",
+          "url": "https://www.gov.br/mds/pt-br/acoes-e-programas/cadastro-unico",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    },
+    {
+      "id": "seguro-defeso",
+      "nome": "Seguro-Defeso",
+      "esfera": "federal",
+      "categorias": [
+        "trabalho",
+        "transferencia-de-renda"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "INSS / Gov.br",
+      "descricao": "Seguro-desemprego temporário para pescador artesanal impedido de exercer a pesca durante o período de defeso, quando cumpre os requisitos legais.",
+      "finalidade": "Seguro-desemprego temporário para pescador artesanal impedido de exercer a pesca durante o período de defeso, quando cumpre os requisitos legais.",
+      "publicoAlvo": "",
+      "elegibilidade": [
+        "Pescador artesanal que atenda aos requisitos legais e cadastrais."
+      ],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a fonte oficial e os canais responsáveis para conhecer os requisitos e o procedimento atual."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "INSS / Gov.br",
+          "documento": "Seguro-Desemprego do Pescador Artesanal",
+          "url": "https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego-do-pescador-artesanal",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    },
+    {
+      "id": "incapacidade-temporaria",
+      "nome": "Auxílio por incapacidade temporária (antigo auxílio-doença)",
+      "esfera": "federal",
+      "categorias": [
+        "trabalho",
+        "saude"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "INSS",
+      "descricao": "Benefício previdenciário que pode substituir a renda do segurado durante incapacidade temporária para o trabalho ou atividade habitual, quando comprovada nos termos do INSS.",
+      "finalidade": "Benefício previdenciário que pode substituir a renda do segurado durante incapacidade temporária para o trabalho ou atividade habitual, quando comprovada nos termos do INSS.",
+      "publicoAlvo": "",
+      "elegibilidade": [
+        "Ter qualidade de segurado e comprovar incapacidade por mais de 15 dias consecutivos; em regra, cumprir carência, com exceções legais."
+      ],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a fonte oficial e os canais responsáveis para conhecer os requisitos e o procedimento atual."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "INSS",
+          "documento": "Auxílio por incapacidade temporária",
+          "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/beneficios-por-incapacidade/auxilio-por-incapacidade-temporaria",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    },
+    {
+      "id": "auxilio-acidente",
+      "nome": "Auxílio-acidente",
+      "esfera": "federal",
+      "categorias": [
+        "trabalho",
+        "saude"
+      ],
+      "palavrasChave": [],
+      "orgaoResponsavel": "INSS",
+      "descricao": "Benefício previdenciário indenizatório para segurado que, após acidente e consolidação das lesões, tenha sequela permanente que reduza definitivamente a capacidade para o trabalho habitual. Pode permitir que a pessoa continue trabalhando.",
+      "finalidade": "Benefício previdenciário indenizatório para segurado que, após acidente e consolidação das lesões, tenha sequela permanente que reduza definitivamente a capacidade para o trabalho habitual. Pode permitir que a pessoa continue trabalhando.",
+      "publicoAlvo": "",
+      "elegibilidade": [
+        "Ter qualidade de segurado na data do acidente e pertencer a categoria abrangida; sequela e redução da capacidade são avaliadas pelo INSS. Não há carência."
+      ],
+      "requisitos": [],
+      "valor": null,
+      "comoSolicitar": [
+        "Consulte a fonte oficial e os canais responsáveis para conhecer os requisitos e o procedimento atual."
+      ],
+      "documentos": [],
+      "atendimento": [],
+      "regras": [],
+      "fontes": [
+        {
+          "orgao": "INSS",
+          "documento": "Auxílio-Acidente",
+          "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/beneficios-por-incapacidade/auxilio-acidente",
+          "publicadoEm": null,
+          "conferidoEm": "2026-12-22"
+        }
+      ],
+      "divergencias": [],
+      "status": "verificado",
+      "revisarAte": "2027-03-22"
+    }
+  ]
+}
