@@ -48,3 +48,31 @@ Consulte [como atualizar o projeto](docs/como-atualizar.md). Depois de alterar o
 ## Contribuir
 
 Correções e sugestões são bem-vindas por meio de *issues* e *pull requests*. Ao sugerir uma informação, inclua a fonte oficial e a data da consulta para facilitar a verificação.
+
+## Fontes oficiais
+
+### Prefeitura de Suzano
+
+- [Portal oficial da Prefeitura](https://suzano.sp.gov.br/)
+- [CRAS — unidades, contatos e orientações](https://suzano.sp.gov.br/assistencia-e-desenvolvimento-social/cras-centro-de-referencia-da-assistencia-social/)
+- [PAIF — Serviço de Proteção e Atendimento Integral à Família](https://suzano.sp.gov.br/assistencia-e-desenvolvimento-social/paif-programa-de-atencao-integral-a-familia/)
+- [CREAS — atendimento especializado](https://suzano.sp.gov.br/assistencia-e-desenvolvimento-social/creas-2/)
+- [Benefícios eventuais — auxílio-funeral, vulnerabilidade e natalidade](https://suzano.sp.gov.br/assistencia-e-desenvolvimento-social/beneficios-eventuais-auxilio-funeral-auxilio-vulnerabilidade-auxilio-natalidade/)
+
+### Governo Federal e Previdência
+
+- [MDS — Bolsa Família: regras do programa](https://www.gov.br/mds/pt-br/acoes-e-programas/bolsa-familia/paginas/conheca-as-regras)
+- [MDS — Gás do Povo](https://www.gov.br/mds/pt-br/acoes-e-programas/gas-do-povo)
+- [ANEEL — Tarifa Social de Energia Elétrica](https://www.gov.br/aneel/pt-br/assuntos/tarifas/tarifa-social)
+- [Ministério das Cidades — Minha Casa, Minha Vida](https://www.gov.br/cidades/pt-br/assuntos/mcmv)
+- [MEC — Pé-de-Meia](https://www.gov.br/mec/pt-br/pe-de-meia)
+- [MDS — Carteira da Pessoa Idosa](https://www.gov.br/mds/pt-br/acoes-e-programas/carteira-da-pessoa-idosa)
+- [MDS — Bolsa Verde](https://www.gov.br/mds/pt-br/acoes-e-programas/bolsa-verde)
+- [MDS — Cadastro Único](https://www.gov.br/mds/pt-br/acoes-e-programas/cadastro-unico)
+- [Gov.br — informações sobre o Seguro-Defeso](https://www.gov.br/pt-br/servicos/solicitar-seguro-defeso-pescador-artesanal)
+- [MTE — orientações atualizadas do Seguro-Defeso](https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/outubro/pescadores-tem-prazo-ampliado-para-solicitar-o-seguro-defeso)
+- [INSS — BPC (benefício assistencial)](https://www.gov.br/inss/pt-br/direitos-e-deveres/beneficios-assistenciais/beneficio-assistencial-a-pessoa-com-deficiencia-bpc-loas)
+- [INSS — auxílio por incapacidade temporária](https://www.gov.br/inss/pt-br/direitos-e-deveres/beneficios-por-incapacidade/auxilio-por-incapacidade-temporaria)
+- [INSS — auxílio-acidente](https://www.gov.br/inss/pt-br/direitos-e-deveres/beneficios-por-incapacidade/auxilio-acidente)
+
+Os links levam às páginas dos órgãos responsáveis. Regras, critérios e endereços podem mudar; consulte cada fonte para confirmar a informação vigente.
