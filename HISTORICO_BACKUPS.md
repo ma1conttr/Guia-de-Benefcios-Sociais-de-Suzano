@@ -33,5 +33,11 @@ Não substituir cópias anteriores. Os ZIPs ficam um nível acima, em `../_segur
 ## Atualização 27/12/2026 — leitura progressiva
 
 - Commit 87f76b2: benefícios passam a abrir ao tocar no próprio nome; as seções 3 e 4 ficam recolhidas e a identificação do ícone da aba usa nova versão de cache.
-- Ampliação em preparação: inclusão pesquisada do PlayPet, Passe Livre Estudantil e Habitação Social/Aluguel Social, com links municipais e aviso sobre divergência de endereço do PlayPet.
+- Commit 761fdb7: inclui PlayPet, Passe Livre Estudantil e Habitação Social/Aluguel Social como cartões recolhidos, com links oficiais e aviso sobre divergência de endereço do PlayPet.
 - Ponto de retorno anterior: G08.
+
+## Pesquisa municipal atualizada — 27/12/2026
+
+- Atualiza o cartão de apoio alimentar com o Programa Municipal de Aquisição de Alimentos e o Banco de Alimentos. A Prefeitura informou em 2026 atendimento de 2.750 famílias por meio de 28 entidades; o texto esclarece que não há pedido individual que garanta cesta ou entrega direta.
+- A lista municipal agora apresenta 10 cartões de benefícios e serviços locais, incluindo os novos itens PlayPet, Passe Livre Estudantil e Habitação Social/Aluguel Social. O Passe Livre aponta para o portal semestral para evitar datas vencidas.
+- Pesquisa baseada na Carta de Serviços e páginas da Prefeitura de Suzano. Renda Cidadã e Amigo do Idoso aparecem na Carta de Serviços, mas não encontrei confirmação atual de inscrições ativas; não são apresentados como benefício com ingresso aberto.
