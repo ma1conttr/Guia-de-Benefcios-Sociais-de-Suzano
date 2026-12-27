@@ -59,3 +59,7 @@ Não substituir cópias anteriores. Os ZIPs ficam um nível acima, em `../_segur
 - No celular, controles A−/A+ agora não sobrepõem o aviso do guia; o estado de leitura fica acessível a leitores de tela sem ocupar largura visível.
 - Nome e categoria dos cartões se organizam em linhas separadas; exemplos resumidos permanecem antes da explicação completa.
 - Prévia: ../_previsualizacao-local/Guia-de-Beneficios-Suzano_atualizacao-13.zip.
+
+## Atualização 14 — 27/12/2026
+- O resumo e a explicação prática ficaram recolhidos dentro do controle “Ver exemplo prático” em cada cartão; abrir o benefício não despeja mais esse texto na tela.
+- Layout mobile dos controles de fonte e cartões ajustado para evitar sobreposição e quebra apertada.

@@ -145,12 +145,18 @@
     const detalhe = document.createElement('details');
     detalhe.className = 'card-disclosure';
     detalhe.open = false;
+    const paragrafoPratico = cartao.querySelector(':scope > .example');
+    const exemploRecolhivel = document.createElement('details');
+    exemploRecolhivel.className = 'example-disclosure';
+    const abrirExemplo = document.createElement('summary');
+    abrirExemplo.textContent = 'Ver exemplo prático';
     const nomeBeneficio = normalizar(titulo.childNodes[0]?.textContent?.trim());
     const resumoExemplo = document.createElement('p');
     resumoExemplo.className = 'card-preview';
     const rotuloExemplo = document.createElement('strong');
-    rotuloExemplo.textContent = 'Exemplo resumido: ';
+    rotuloExemplo.textContent = 'Resumo: ';
     resumoExemplo.append(rotuloExemplo, document.createTextNode(exemplosResumidos[nomeBeneficio] || 'Abra para ver uma situação prática e os próximos passos.'));
+    exemploRecolhivel.append(abrirExemplo, resumoExemplo);
     const abrir = document.createElement('summary');
     abrir.className = 'card-title-summary';
     const nosTitulo = [...titulo.childNodes];
@@ -160,7 +166,14 @@
     rotuloTitulo.textContent = textoTitulo?.textContent?.trim() || titulo.textContent.trim();
     abrir.append(rotuloTitulo, ...nosTitulo.filter((no) => no !== textoTitulo));
     detalhe.append(abrir);
-    [...cartao.childNodes].filter((no) => no !== titulo).forEach((no) => detalhe.append(no));
+    [...cartao.childNodes].filter((no) => no !== titulo).forEach((no) => {
+      if (no === paragrafoPratico) {
+        if (paragrafoPratico) exemploRecolhivel.append(paragrafoPratico);
+        detalhe.append(exemploRecolhivel);
+      } else {
+        detalhe.append(no);
+      }
+    });
 
     const voltar = document.createElement('button');
     voltar.type = 'button';
@@ -171,7 +184,7 @@
       busca.scrollIntoView({ behavior: 'auto', block: 'start' });
       campo.focus({ preventScroll: true });
     });
-    cartao.replaceChildren(detalhe, resumoExemplo, voltar);
+    cartao.replaceChildren(detalhe, voltar);
   });
   function irParaResultado() {
     requestAnimationFrame(() => {

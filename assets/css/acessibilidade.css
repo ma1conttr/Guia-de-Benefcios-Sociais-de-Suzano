@@ -105,6 +105,12 @@ body { font-size: 1.25rem; line-height: 1.65; }
 .section#municipais .card-disclosure[open] > .card-title-summary { background: #edf4f8; }
 .card-preview { margin: 0 !important; padding: 10px 12px; border-radius: 9px; background: #f3f6f3; color: #35483d; line-height: 1.5; }
 .card-preview strong { color: var(--green-dark); }
+.example-disclosure { margin: 12px 0; }
+.example-disclosure > summary { min-height: 52px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 14px; border: 2px solid var(--line); border-radius: 11px; background: #f3f7f4; color: var(--green-dark); font-weight: 750; list-style: none; cursor: pointer; }
+.example-disclosure > summary::-webkit-details-marker { display: none; }
+.example-disclosure > summary::after { content: "＋"; flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: #dcebe1; font-size: 1.2rem; }
+.example-disclosure[open] > summary::after { content: "−"; }
+.example-disclosure[open] > summary { margin-bottom: 10px; }
 :root[data-theme="dark"] .grupo-beneficios > summary { background: #416b55; color: #f3f7f3; }
 :root[data-theme="dark"] .grupo-beneficios[open] > summary { background: #365b48; }
 :root[data-theme="dark"] .section#municipais .grupo-beneficios > summary { background: #426b80; color: #f2f7fa; }
@@ -113,8 +119,15 @@ body { font-size: 1.25rem; line-height: 1.65; }
 :root[data-theme="dark"] .section#municipais .card-disclosure[open] > .card-title-summary { background: #2e3940; }
 :root[data-theme="dark"] .card-preview { background: #2b342e; color: #d1d9d3; }
 :root[data-theme="dark"] .card-preview strong { color: #b0c8b6; }
+:root[data-theme="dark"] .example-disclosure > summary { background: #303a33; border-color: #58645b; color: #c5d8c9; }
+:root[data-theme="dark"] .example-disclosure > summary::after { background: #46594b; }
 @media (max-width: 700px) { .grupo-beneficios > summary { min-height: 72px; padding: 15px 16px; font-size: 1.02rem; } .grupo-beneficios > summary::after { width: 40px; height: 40px; } .card-title-summary { min-height: 60px; } }
 @media (prefers-reduced-motion: reduce) { .grupo-beneficios > summary, .card-title-summary { transition: none !important; } }
+.example-disclosure > summary { transition: background-color .16s ease, border-color .16s ease, color .16s ease; }
+.example-disclosure > summary:hover, .example-disclosure > summary:focus-visible { border-color: #92b29a; background: #e8f1ea; }
+:root[data-theme="dark"] .example-disclosure > summary:hover, :root[data-theme="dark"] .example-disclosure > summary:focus-visible { border-color: #829b88; background: #37433a; }
+.example-disclosure > summary:focus-visible { outline: 3px solid #f0b928; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .example-disclosure > summary { transition: none !important; } }
 
 /* Keep live status available to assistive technology without taking visible space. */
 .sr-only { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important; border: 0 !important; }
@@ -125,4 +138,5 @@ body { font-size: 1.25rem; line-height: 1.65; }
   .card-title-summary .tag { grid-column: 1; width: max-content; max-width: 100%; margin: 0; white-space: normal; }
   .card-title-summary::after { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
   .card-disclosure[open] > .card-title-summary { padding: 10px; }
+  .example-disclosure > summary { min-height: 56px; }
 }
