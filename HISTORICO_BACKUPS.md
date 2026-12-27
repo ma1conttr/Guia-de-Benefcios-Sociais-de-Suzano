@@ -8,3 +8,4 @@ Não substituir cópias anteriores. Os ZIPs ficam um nível acima, em `../_segur
 | G01 | 27/12/2026 | `codex/diagnostico-inicial` | `4118cdb` | `Guia-de-Benefcios-Sociais-de-Suzano_2026-12-27_01-antes-controle-marcadores.zip` | Cópia integral antes da atualização de mapa pareada. |
 
 As próximas linhas devem registrar cada atualização individual, seu backup anterior, commit, resumo e validação.
+| G02 | 27/12/2026 | `codex/diagnostico-inicial` | `24c88eb` | `Guia-de-Benefcios-Sociais-de-Suzano_2026-12-27_02-antes-reformulacao-acessivel.zip` | Ponto de retorno antes da busca guiada e dos grupos recolhíveis. |

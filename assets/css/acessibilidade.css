@@ -1,0 +1,32 @@
+/* Camada de navegação simples para a página inicial, sem alterar o conteúdo dos benefícios. */
+[hidden] { display: none !important; }
+body { font-size: 18px; line-height: 1.65; }
+.busca-assistida { margin: 24px 0; padding: 22px; background: var(--white); border: 2px solid var(--line); border-radius: 18px; box-shadow: 0 4px 16px #163a2510; }
+.busca-assistida h2 { margin: 0 0 6px; color: var(--green-dark); }
+.busca-assistida h3 { margin: 22px 0 10px; font-size: 1.12rem; }
+.busca-assistida > p { margin: 0 0 16px; }
+.busca-assistida label { display: block; margin: 0 0 6px; font-weight: 750; }
+.busca-assistida-linha { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
+#busca-beneficios { min-height: 56px; border: 2px solid var(--green-dark); border-radius: 12px; padding: 10px 14px; font: inherit; background: var(--white); color: var(--ink); }
+.limpar-busca, .situacao { min-height: 56px; padding: 10px 16px; border: 2px solid var(--green-dark); border-radius: 12px; background: var(--white); color: var(--green-dark); font: inherit; font-weight: 700; cursor: pointer; }
+.situacoes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.situacao { text-align: left; line-height: 1.3; }
+.situacao:hover, .situacao:focus-visible, .limpar-busca:hover { background: #eaf4ed; }
+.resultado-busca { min-height: 1.6em; margin: 14px 0 0 !important; color: var(--green-dark); font-weight: 700; }
+.aviso-busca { margin: 8px 0 0 !important; padding: 12px 14px; border-left: 5px solid var(--yellow); border-radius: 8px; background: #fff9e8; color: #4a432d; }
+.grupo-beneficios { margin-top: 14px; }
+.grupo-beneficios > summary { min-height: 58px; padding: 14px 18px; border: 2px solid var(--line); border-left: 6px solid var(--green); border-radius: 12px; background: var(--white); color: var(--green-dark); font-size: 1.06rem; font-weight: 750; cursor: pointer; }
+.grupo-beneficios[open] > summary { margin-bottom: 14px; }
+.grupo-beneficios .cards { margin-top: 0; }
+.grupo-beneficios .card[hidden] { display: none !important; }
+:focus-visible { outline: 4px solid #b46a00 !important; outline-offset: 3px; }
+:root[data-theme="dark"] .busca-assistida { background: var(--white); }
+:root[data-theme="dark"] .situacao, :root[data-theme="dark"] .limpar-busca, :root[data-theme="dark"] #busca-beneficios { background: #19231d; color: var(--ink); border-color: #8addac; }
+:root[data-theme="dark"] .situacao:hover, :root[data-theme="dark"] .situacao:focus-visible, :root[data-theme="dark"] .limpar-busca:hover { background: #233b2c; }
+:root[data-theme="dark"] .aviso-busca { background: #302b1b; color: #f0e6c6; }
+@media (max-width: 700px) {
+  .busca-assistida { padding: 18px 14px; }
+  .busca-assistida-linha { grid-template-columns: 1fr; }
+  .situacoes { grid-template-columns: 1fr; }
+  .limpar-busca { width: 100%; }
+}
