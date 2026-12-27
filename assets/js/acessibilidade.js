@@ -119,6 +119,7 @@
     if (!titulo) return;
     const detalhe = document.createElement('details');
     detalhe.className = 'card-disclosure';
+    detalhe.open = false;
     const abrir = document.createElement('summary');
     abrir.className = 'card-title-summary';
     abrir.append(...titulo.childNodes);
