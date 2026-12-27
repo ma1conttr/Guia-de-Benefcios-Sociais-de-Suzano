@@ -115,3 +115,14 @@ body { font-size: 1.25rem; line-height: 1.65; }
 :root[data-theme="dark"] .card-preview strong { color: #b0c8b6; }
 @media (max-width: 700px) { .grupo-beneficios > summary { min-height: 72px; padding: 15px 16px; font-size: 1.02rem; } .grupo-beneficios > summary::after { width: 40px; height: 40px; } .card-title-summary { min-height: 60px; } }
 @media (prefers-reduced-motion: reduce) { .grupo-beneficios > summary, .card-title-summary { transition: none !important; } }
+
+/* Keep live status available to assistive technology without taking visible space. */
+.sr-only { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important; border: 0 !important; }
+@media (max-width: 700px) {
+  .reading-tools { position: static; width: max-content; max-width: 100%; margin: 14px 0 0 auto; }
+  .card-title-summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto; gap: 7px 10px; padding: 8px 2px; }
+  .card-title-summary .card-label { grid-column: 1; min-width: 0; }
+  .card-title-summary .tag { grid-column: 1; width: max-content; max-width: 100%; margin: 0; white-space: normal; }
+  .card-title-summary::after { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+  .card-disclosure[open] > .card-title-summary { padding: 10px; }
+}

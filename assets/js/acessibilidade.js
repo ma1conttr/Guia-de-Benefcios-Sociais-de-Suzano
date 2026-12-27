@@ -153,7 +153,12 @@
     resumoExemplo.append(rotuloExemplo, document.createTextNode(exemplosResumidos[nomeBeneficio] || 'Abra para ver uma situação prática e os próximos passos.'));
     const abrir = document.createElement('summary');
     abrir.className = 'card-title-summary';
-    abrir.append(...titulo.childNodes);
+    const nosTitulo = [...titulo.childNodes];
+    const textoTitulo = nosTitulo.find((no) => no.nodeType === Node.TEXT_NODE);
+    const rotuloTitulo = document.createElement('span');
+    rotuloTitulo.className = 'card-label';
+    rotuloTitulo.textContent = textoTitulo?.textContent?.trim() || titulo.textContent.trim();
+    abrir.append(rotuloTitulo, ...nosTitulo.filter((no) => no !== textoTitulo));
     detalhe.append(abrir);
     [...cartao.childNodes].filter((no) => no !== titulo).forEach((no) => detalhe.append(no));
 

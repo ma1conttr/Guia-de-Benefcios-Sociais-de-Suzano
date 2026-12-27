@@ -54,3 +54,8 @@ Não substituir cópias anteriores. Os ZIPs ficam um nível acima, em `../_segur
 - Acrescentado um exemplo resumido em todos os 22 cartões antes da explicação detalhada.
 - Prévia: ../_previsualizacao-local/Guia-de-Beneficios-Suzano_atualizacao-12.zip.
 - Backup de retorno: ../_seguranca-projetos-suzano/Guia-de-Beneficios-Suzano_2026-12-27_12-antes-destaque-resumos.zip.
+
+## Atualização 13 — 27/12/2026
+- No celular, controles A−/A+ agora não sobrepõem o aviso do guia; o estado de leitura fica acessível a leitores de tela sem ocupar largura visível.
+- Nome e categoria dos cartões se organizam em linhas separadas; exemplos resumidos permanecem antes da explicação completa.
+- Prévia: ../_previsualizacao-local/Guia-de-Beneficios-Suzano_atualizacao-13.zip.
