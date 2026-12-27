@@ -19,7 +19,6 @@ body { font-size: 18px; line-height: 1.65; }
 .grupo-beneficios[open] > summary { margin-bottom: 14px; }
 .grupo-beneficios .cards { margin-top: 0; }
 .grupo-beneficios .card[hidden] { display: none !important; }
-:root { scroll-behavior: smooth; }
 .card, .toc a, .mark { transition: background-color .12s ease, border-color .12s ease, color .12s ease, box-shadow .12s ease; }
 .card:hover, .card:focus-within { transform: none; box-shadow: 0 3px 12px #163a2510; }
 .toc a:hover, .toc a:focus-visible { transform: none; }
