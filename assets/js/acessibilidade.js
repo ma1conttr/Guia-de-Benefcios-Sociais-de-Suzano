@@ -98,7 +98,20 @@
     const resumo = document.createElement('summary');
     const nome = secao.id === 'municipais' ? 'benefícios e serviços de Suzano' : 'programas federais';
     resumo.append(document.createTextNode(`Ver ${nome} (${quantidade})`));
-    detalhes.append(resumo, cards);
+    const mostrarCategoria = document.createElement('button');
+    mostrarCategoria.type = 'button';
+    mostrarCategoria.className = 'ver-todos-grupo';
+    mostrarCategoria.hidden = true;
+    mostrarCategoria.textContent = `Ver todos os ${quantidade} ${nome}`;
+    mostrarCategoria.addEventListener('click', () => {
+      campo.value = '';
+      termosDaSituacao = [];
+      atualizar();
+      grupos.forEach((grupo) => { grupo.open = grupo === detalhes; });
+      resumo.scrollIntoView({ behavior: 'auto', block: 'start' });
+      resumo.focus({ preventScroll: true });
+    });
+    detalhes.append(resumo, cards, mostrarCategoria);
     secao.append(detalhes);
     return detalhes;
   }).filter(Boolean);
@@ -135,7 +148,13 @@
       cartao.hidden = !mostrar;
       if (mostrar) encontrados += 1;
     });
-    grupos.forEach((grupo) => { grupo.open = Boolean(validos.length); });
+    grupos.forEach((grupo) => {
+      grupo.open = Boolean(validos.length);
+      const cartoesDoGrupo = [...grupo.querySelectorAll('.card')];
+      const encontradosNoGrupo = cartoesDoGrupo.filter((cartao) => !cartao.hidden).length;
+      const mostrarCategoria = grupo.querySelector('.ver-todos-grupo');
+      mostrarCategoria.hidden = !validos.length || !encontradosNoGrupo || encontradosNoGrupo === cartoesDoGrupo.length;
+    });
     limpar.hidden = !campo.value;
     if (!validos.length) resultado.textContent = 'Escolha uma situação ou pesquise uma palavra.';
     else if (!encontrados) resultado.textContent = 'Nenhuma informação encontrada. Tente outra palavra ou veja as categorias abaixo.';
@@ -145,5 +164,15 @@
   form.addEventListener('submit', (evento) => { evento.preventDefault(); campo.blur(); irParaResultado(); });
   campo.addEventListener('input', () => { termosDaSituacao = []; atualizar(); });
   limpar.addEventListener('click', () => { campo.value = ''; termosDaSituacao = []; atualizar(); campo.focus(); });
+  verListaCompleta.addEventListener('click', () => {
+    const abertas = grupos.filter((grupo) => [...grupo.querySelectorAll('.card')].some((cartao) => !cartao.hidden));
+    campo.value = '';
+    termosDaSituacao = [];
+    atualizar();
+    grupos.forEach((grupo) => { grupo.open = abertas.includes(grupo); });
+    const resumo = abertas[0]?.querySelector('summary');
+    resumo?.scrollIntoView({ behavior: 'auto', block: 'start' });
+    resumo?.focus({ preventScroll: true });
+  });
   atualizar();
 })();
