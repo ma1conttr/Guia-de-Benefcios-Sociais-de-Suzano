@@ -11,7 +11,7 @@
   titulo.id = 'busca-assistida-titulo';
   titulo.textContent = 'Encontre o que você procura';
   const explicacao = document.createElement('p');
-  explicacao.textContent = 'Pesquise pelo nome do benefício ou escreva o que está acontecendo. Você também pode escolher uma situação abaixo.';
+  explicacao.textContent = 'Pesquise pelo nome do benefício ou escreva o que está acontecendo.';
 
   const form = document.createElement('form');
   form.id = 'busca-beneficios-form';
@@ -35,52 +35,12 @@
   linha.append(campo, limpar);
   form.append(label, linha);
 
-  const painelSituacoes = document.createElement('details');
-  painelSituacoes.className = 'situacoes-recolhiveis';
-  const situacoesResumo = document.createElement('summary');
-  situacoesResumo.textContent = 'Buscar por situação (opcional)';
-  const situacoes = document.createElement('div');
-  situacoes.className = 'situacoes';
-  situacoes.setAttribute('role', 'group');
-  situacoes.setAttribute('aria-label', 'Escolha uma situação para encontrar orientações');
-  painelSituacoes.append(situacoesResumo, situacoes);
-  const opcoes = [
-    ['Minha família tem baixa renda', ['bolsa família', 'cadastro único', 'bpc', 'tarifa social']],
-    ['Sou uma pessoa idosa', ['bpc', 'carteira da pessoa idosa', 'proteção à pessoa idosa']],
-    ['Sou uma pessoa com deficiência', ['bpc', 'proteção à pessoa idosa e à pessoa com deficiência']],
-    ['Estou grávida ou tenho filhos', ['benefícios eventuais', 'bolsa família', 'pé-de-meia']],
-    ['Estou sem trabalho', ['cadastro único', 'bolsa família', 'auxílio por incapacidade']],
-    ['Preciso de alimentos', ['alimentos e segurança alimentar']],
-    ['Preciso de ajuda com moradia', ['minha casa, minha vida', 'habitação social e aluguel social']],
-    ['Estou passando por violência', ['creas']],
-    ['A conta de luz está difícil de pagar', ['tarifa social de energia elétrica']],
-  ];
-  let termosDaSituacao = [];
-  opcoes.forEach(([texto, termos]) => {
-    const botao = document.createElement('button');
-    botao.type = 'button';
-    botao.className = 'situacao';
-    botao.textContent = texto;
-    botao.addEventListener('click', () => {
-      termosDaSituacao = termos.map(normalizar);
-      campo.value = texto;
-      atualizar();
-      painelSituacoes.open = false;
-      irParaResultado();
-    });
-    situacoes.append(botao);
-  });
-
-  const aviso = document.createElement('p');
-  aviso.className = 'aviso-busca';
-  aviso.textContent = 'A busca ajuda a encontrar informações. Ela não confirma que a pessoa tem direito ao benefício nem garante concessão.';
   const resultado = document.createElement('p');
   resultado.className = 'resultado-busca';
   resultado.id = 'resultado-busca';
   resultado.setAttribute('role', 'status');
   resultado.setAttribute('aria-live', 'polite');
-  resultado.textContent = 'Escolha uma situação ou pesquise uma palavra.';
-  busca.append(titulo, explicacao, form, painelSituacoes, resultado, aviso);
+  busca.append(titulo, explicacao, form, resultado);
 
   const toc = principal.querySelector('.toc');
   toc?.remove();
@@ -200,7 +160,7 @@
 
   function atualizar() {
     const termo = normalizar(campo.value);
-    const termos = [termo, ...termosDaSituacao];
+    const termos = [termo];
     aliases.forEach(([regra, destino]) => { if (regra.test(termo)) termos.push(...destino.map(normalizar)); });
     const validos = termos.filter(Boolean);
     let encontrados = 0;
@@ -217,14 +177,14 @@
       const encontradosNoGrupo = cartoesDoGrupo.filter((cartao) => !cartao.hidden).length;
     });
     limpar.hidden = !campo.value;
-    if (!validos.length) resultado.textContent = 'Escolha uma situação ou pesquise uma palavra.';
+    if (!validos.length) resultado.textContent = '';
     else if (!encontrados) resultado.textContent = 'Nenhuma informação encontrada. Tente outra palavra ou veja as categorias abaixo.';
     else resultado.textContent = `${encontrados} ${encontrados === 1 ? 'informação encontrada' : 'informações encontradas'}. Confira os detalhes e a fonte oficial.`;
   }
 
   form.addEventListener('submit', (evento) => { evento.preventDefault(); campo.blur(); irParaResultado(); });
-  campo.addEventListener('input', () => { termosDaSituacao = []; if (!campo.value) grupos.forEach((grupo) => { grupo.dataset.listaCompleta = 'false'; }); atualizar(); });
-  limpar.addEventListener('click', () => { campo.value = ''; termosDaSituacao = []; grupos.forEach((grupo) => { grupo.dataset.listaCompleta = 'false'; }); atualizar(); campo.focus(); });
+  campo.addEventListener('input', () => { if (!campo.value) grupos.forEach((grupo) => { grupo.dataset.listaCompleta = 'false'; }); atualizar(); });
+  limpar.addEventListener('click', () => { campo.value = ''; grupos.forEach((grupo) => { grupo.dataset.listaCompleta = 'false'; }); atualizar(); campo.focus(); });
   atualizar();
 
   const diminuirFonte = document.querySelector('#font-decrease');

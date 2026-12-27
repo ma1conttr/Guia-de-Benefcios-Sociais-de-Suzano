@@ -26,16 +26,13 @@ body { font-size: 1.25rem; line-height: 1.65; }
 .busca-assistida label { display: block; margin: 0 0 6px; font-weight: 750; }
 .busca-assistida-linha { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
 #busca-beneficios { min-height: 56px; border: 2px solid var(--green-dark); border-radius: 12px; padding: 10px 14px; font: inherit; background: var(--white); color: var(--ink); }
-.limpar-busca, .situacao { min-height: 56px; padding: 10px 16px; border: 2px solid var(--green-dark); border-radius: 12px; background: var(--white); color: var(--green-dark); font: inherit; font-weight: 700; cursor: pointer; }
-.situacoes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-.situacao { text-align: left; line-height: 1.3; }
-.situacao:hover, .situacao:focus-visible, .limpar-busca:hover { background: #eaf4ed; }
+.limpar-busca { min-height: 56px; padding: 10px 16px; border: 2px solid var(--green-dark); border-radius: 12px; background: var(--white); color: var(--green-dark); font: inherit; font-weight: 700; cursor: pointer; }
+.limpar-busca:hover, .limpar-busca:focus-visible { background: #eaf4ed; }
 .resultado-busca { min-height: 1.6em; margin: 14px 0 0 !important; color: var(--green-dark); font-weight: 700; }
 .ver-todos-grupo { min-height: 52px; margin-top: 14px; padding: 10px 16px; border: 2px solid var(--green-dark); border-radius: 12px; background: var(--green-dark); color: #fff; font: inherit; font-weight: 750; cursor: pointer; }
 .ver-todos-grupo:hover, .ver-todos-grupo:focus-visible { filter: brightness(1.08); }
 .section#municipais .grupo-beneficios > summary { border-left-color: #0878a5; color: #075b9a; }
 .section#municipais .ver-todos-grupo { background: #075b9a; border-color: #075b9a; }
-.aviso-busca { margin: 8px 0 0 !important; padding: 12px 14px; border-left: 5px solid var(--yellow); border-radius: 8px; background: #fff9e8; color: #4a432d; }
 .grupo-beneficios { margin-top: 14px; }
 .grupo-beneficios > summary { min-height: 58px; padding: 14px 18px; border: 2px solid var(--line); border-left: 6px solid var(--green); border-radius: 12px; background: var(--white); color: var(--green-dark); font-size: 1.06rem; font-weight: 750; cursor: pointer; }
 .grupo-beneficios[open] > summary { margin-bottom: 14px; }
@@ -56,9 +53,8 @@ body { font-size: 1.25rem; line-height: 1.65; }
 .card h3 { scroll-margin-top: 1.25rem; }
 :focus-visible { outline: 4px solid #b46a00 !important; outline-offset: 3px; }
 :root[data-theme="dark"] .busca-assistida { background: var(--white); }
-:root[data-theme="dark"] .situacao, :root[data-theme="dark"] .limpar-busca, :root[data-theme="dark"] #busca-beneficios { background: #242c27; color: var(--ink); border-color: #90aa96; }
-:root[data-theme="dark"] .situacao:hover, :root[data-theme="dark"] .situacao:focus-visible, :root[data-theme="dark"] .limpar-busca:hover { background: #303a33; }
-:root[data-theme="dark"] .aviso-busca { background: #35352b; color: #e0dac4; }
+:root[data-theme="dark"] .limpar-busca, :root[data-theme="dark"] #busca-beneficios { background: #242c27; color: var(--ink); border-color: #90aa96; }
+:root[data-theme="dark"] .limpar-busca:hover, :root[data-theme="dark"] .limpar-busca:focus-visible { background: #303a33; }
 :root[data-theme="dark"] .card .example { color: #d1d9d3; }
 :root[data-theme="dark"] .card .example strong { color: #b0c8b6; }
 :root[data-theme="dark"] .reading-tools { background: #242c27; border-color: #4a554d; }
@@ -67,7 +63,6 @@ body { font-size: 1.25rem; line-height: 1.65; }
 @media (max-width: 700px) {
   .busca-assistida { padding: 18px 14px; }
   .busca-assistida-linha { grid-template-columns: 1fr; }
-  .situacoes { grid-template-columns: 1fr; }
   .limpar-busca { width: 100%; }
   .mark-logo { border-radius: 12px; }
 }
@@ -82,10 +77,6 @@ body { font-size: 1.25rem; line-height: 1.65; }
 :root[data-theme="dark"] .card-preview strong, :root[data-theme="dark"] .card-completo > summary { color: #b0c8b6; }
 :root[data-theme="dark"] .voltar-busca { background: #242c27; border-color: #58645b; color: #b0c8b6; }
 :root[data-theme="dark"] .voltar-busca:hover, :root[data-theme="dark"] .voltar-busca:focus-visible { background: #303a33; }
-.situacoes-recolhiveis { margin: 14px 0 0; }
-.situacoes-recolhiveis > summary { min-height: 56px; display: flex; align-items: center; padding: 12px 16px; border: 2px solid var(--line); border-radius: 12px; background: var(--white); color: var(--green-dark); font-weight: 750; cursor: pointer; }
-.situacoes-recolhiveis[open] > summary { margin-bottom: 12px; }
-:root[data-theme="dark"] .situacoes-recolhiveis > summary { border-color: #b0c8b6; }
 @media (max-width: 800px) { .cards { grid-template-columns: 1fr; } }
 @media (max-width: 600px) { .reading-tools { top: 10px; right: 100px; } }
 
@@ -128,6 +119,27 @@ body { font-size: 1.25rem; line-height: 1.65; }
 :root[data-theme="dark"] .example-disclosure > summary:hover, :root[data-theme="dark"] .example-disclosure > summary:focus-visible { border-color: #829b88; background: #37433a; }
 .example-disclosure > summary:focus-visible { outline: 3px solid #f0b928; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .example-disclosure > summary { transition: none !important; } }
+
+/* Preserve vivid municipal blue and federal green accents in dark mode. */
+:root[data-theme="dark"] .section#municipais h2 { color: #55c7ff; }
+:root[data-theme="dark"] .section#federais h2 { color: #56e38d; }
+:root[data-theme="dark"] .section#municipais .grupo-beneficios > summary { background: #0878a5; border-left-color: #27c4f5; color: #fff; }
+:root[data-theme="dark"] .section#municipais .grupo-beneficios[open] > summary { background: #00648f; }
+:root[data-theme="dark"] .section#federais .grupo-beneficios > summary { background: #13834b; border-left-color: #35da7b; color: #fff; }
+:root[data-theme="dark"] .section#federais .grupo-beneficios[open] > summary { background: #096a3b; }
+:root[data-theme="dark"] .section#municipais .card { border-top-color: #129bce; }
+:root[data-theme="dark"] .section#federais .card { border-top-color: #19a95c; }
+:root[data-theme="dark"] .section#municipais .card .source { color: #65d3ff; }
+:root[data-theme="dark"] .section#federais .card .source { color: #6beaa0; }
+:root[data-theme="dark"] .section#municipais .tag { background: #084c68; border: 1px solid #128fc0; color: #a5e4ff; }
+:root[data-theme="dark"] .section#federais .tag { background: #0a4b30; border: 1px solid #168b50; color: #a4f0c1; }
+:root[data-theme="dark"] .section#municipais .card-preview strong, :root[data-theme="dark"] .section#municipais .card .example strong { color: #66d1ff; }
+:root[data-theme="dark"] .section#federais .card-preview strong, :root[data-theme="dark"] .section#federais .card .example strong { color: #67e99b; }
+:root[data-theme="dark"] .section#municipais .example-disclosure > summary { border-color: #168fc4; color: #9be2ff; }
+:root[data-theme="dark"] .section#municipais .example-disclosure > summary::after { background: #0878a5; color: #fff; }
+:root[data-theme="dark"] .section#federais .example-disclosure > summary { border-color: #168a50; color: #a5edbd; }
+:root[data-theme="dark"] .section#federais .example-disclosure > summary::after { background: #13834b; color: #fff; }
+:root[data-theme="dark"] .theme-toggle[aria-checked="true"] .theme-track { background: #13834b; }
 
 /* Keep live status available to assistive technology without taking visible space. */
 .sr-only { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important; border: 0 !important; }

@@ -63,3 +63,10 @@ Não substituir cópias anteriores. Os ZIPs ficam um nível acima, em `../_segur
 ## Atualização 14 — 27/12/2026
 - O resumo e a explicação prática ficaram recolhidos dentro do controle “Ver exemplo prático” em cada cartão; abrir o benefício não despeja mais esse texto na tela.
 - Layout mobile dos controles de fonte e cartões ajustado para evitar sobreposição e quebra apertada.
+
+## Atualização 16 — 27/12/2026
+- Removida a busca opcional por situação e suas mensagens auxiliares; a pesquisa por nome ou assunto permanece.
+- Parágrafo de apresentação movido para logo abaixo da nota sobre atualização.
+- Acentos azul municipal e verde federal ficaram mais saturados no tema escuro, mantendo os fundos escuros.
+- Prévia revisável: _previsualizacao-local/Guia-de-Beneficios-Suzano_atualizacao-16.zip.
+- Backup anterior: _seguranca-projetos-suzano/Guia-de-Beneficios-Suzano_2026-12-27_16-antes-retirar-situacoes.zip.
