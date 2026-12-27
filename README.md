@@ -14,7 +14,7 @@ O site pode ser aberto no celular ou computador. Dentro de cada informação, co
 - **Previdência:** auxílio por incapacidade temporária (antigo auxílio-doença) e auxílio-acidente.
 - **Serviços municipais:** orientações sobre CRAS, PAIF, CREAS, convivência, abordagem social, acolhimento e atendimentos especializados.
 - **Orientações:** diferença entre programas federais e serviços municipais e caminhos para buscar atendimento.
-- **Busca guiada:** procure pelo nome do benefício ou escolha uma situação (por exemplo, pessoa idosa, deficiência, desemprego ou dificuldade com alimentação) para encontrar orientações relacionadas. Os grupos começam recolhidos; a busca leva ao resultado e oferece um botão para abrir a categoria completa, como os 12 programas federais.
+- **Busca guiada:** procure pelo nome do benefício ou escolha uma situação (por exemplo, pessoa idosa, deficiência, desemprego ou dificuldade com alimentação) para encontrar orientações relacionadas. Cada cartão começa com um resumo em linguagem simples; ao abrir, mostra a explicação completa e a fonte. A busca leva ao resultado, com “Voltar à busca”. Cada categoria mostra um resumo de início e permite abrir o restante da lista quando necessário.
 - **Ordem da página:** benefícios e serviços de Suzano aparecem primeiro, programas federais em seguida, e a busca assistida abaixo dos dois grupos. A busca por situação começa recolhida e pode ser aberta quando necessário.
 
 Os critérios podem mudar. A concessão dos benefícios federais é feita pelo órgão responsável por cada programa; a rede municipal pode orientar, cadastrar ou encaminhar conforme o serviço.
