@@ -113,6 +113,31 @@
     [/\b(casa propria|preciso de moradia|moradia)\b/, ['minha casa, minha vida', 'habitação social e aluguel social']],
   ];
 
+  const exemplosResumidos = {
+    'bolsa familia': 'R$ 800 divididos por 4 pessoas dão R$ 200 por pessoa; depois ainda são verificados os demais critérios.',
+    'bpc loas': 'A pessoa confere os requisitos, atualiza o CadÚnico e pede a análise ao INSS.',
+    'gas do povo': 'A família consulta se recebeu um vale e confirma uma revenda participante antes de sair.',
+    'tarifa social de energia eletrica': 'Se o desconto não aparece na conta, a família pede à distribuidora que confira cadastro e elegibilidade.',
+    'minha casa minha vida': 'A família confirma qual modalidade atende seu caso e onde deve fazer o cadastro.',
+    'pe de meia': 'Se uma parcela não caiu, estudante e escola conferem matrícula e frequência registradas.',
+    'carteira da pessoa idosa': 'Antes da viagem interestadual, a pessoa confirma a reserva e a disponibilidade com a empresa.',
+    'bolsa verde': 'A família confirma se território e atividade de conservação fazem parte das regras do programa.',
+    'cadastro unico cadunico': 'Mudou a renda, o endereço ou quem mora na casa? A pessoa responsável atualiza o cadastro.',
+    'seguro defeso': 'O pescador confere o período e os documentos do defeso antes de pedir a análise.',
+    'auxilio por incapacidade temporaria auxilio doenca': 'Com documentos médicos, a pessoa consulta o INSS sobre o afastamento e o pedido.',
+    'auxilio acidente': 'Após uma sequela do acidente, a pessoa reúne registros e pede a análise ao INSS.',
+    'beneficios eventuais': 'A família relata uma necessidade urgente ao CRAS ou CREAS para avaliação conforme a regra municipal.',
+    'alimentos e seguranca alimentar': 'A família conta ao CRAS qual é a necessidade imediata e recebe orientação sobre a rede local.',
+    'cras e cadastro unico': 'O CRAS escuta a demanda, orienta os caminhos e pode encaminhar para outros serviços.',
+    'paif': 'Família e equipe do CRAS combinam objetivos e retornos para acompanhar as dificuldades.',
+    'creas': 'A equipe especializada avalia a situação de violência ou violação de direitos e combina proteção.',
+    'convivencia abordagem e acolhimento': 'A equipe conversa com respeito, apresenta opções e verifica acolhimento disponível.',
+    'protecao a pessoa idosa e a pessoa com deficiencia': 'A família explica a barreira que enfrenta para receber orientação e encaminhamento adequado.',
+    'habitacao social e aluguel social': 'A família apresenta o risco de moradia ao setor responsável, que avalia se há apoio previsto.',
+    'passe livre estudantil': 'O estudante confere prazo, modalidade e documentos; o passe depende de aprovação.',
+    'playpet suzano': 'A pessoa confirma documentos, vacinação, endereço e horário antes de levar o cão ao PlayPet.'
+  };
+
   const cartoes = secoes.flatMap((secao) => [...secao.querySelectorAll('.card')]);
   cartoes.forEach((cartao) => {
     const titulo = cartao.querySelector(':scope > h3');
@@ -120,6 +145,12 @@
     const detalhe = document.createElement('details');
     detalhe.className = 'card-disclosure';
     detalhe.open = false;
+    const nomeBeneficio = normalizar(titulo.childNodes[0]?.textContent?.trim());
+    const resumoExemplo = document.createElement('p');
+    resumoExemplo.className = 'card-preview';
+    const rotuloExemplo = document.createElement('strong');
+    rotuloExemplo.textContent = 'Exemplo resumido: ';
+    resumoExemplo.append(rotuloExemplo, document.createTextNode(exemplosResumidos[nomeBeneficio] || 'Abra para ver uma situação prática e os próximos passos.'));
     const abrir = document.createElement('summary');
     abrir.className = 'card-title-summary';
     abrir.append(...titulo.childNodes);
@@ -135,7 +166,7 @@
       busca.scrollIntoView({ behavior: 'auto', block: 'start' });
       campo.focus({ preventScroll: true });
     });
-    cartao.replaceChildren(detalhe, voltar);
+    cartao.replaceChildren(detalhe, resumoExemplo, voltar);
   });
   function irParaResultado() {
     requestAnimationFrame(() => {

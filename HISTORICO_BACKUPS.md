@@ -47,3 +47,10 @@ Não substituir cópias anteriores. Os ZIPs ficam um nível acima, em `../_segur
 - Foram removidos o resumo “null” e o botão intermediário de mostrar todos; a categoria inicial continua recolhida para manter a tela leve.
 - A pesquisa filtra a lista e mantém o botão “Voltar à busca” nos resultados.
 - Cache da acessibilidade atualizado para v11.
+
+## Atualização 12 — 27/12/2026
+- Destaque visual maior nos controles de benefícios municipais e federais (azul e verde), com estado aberto mais claro.
+- Removido sublinhado constante dos títulos clicáveis; foco de teclado e ícones de abrir/fechar continuam visíveis.
+- Acrescentado um exemplo resumido em todos os 22 cartões antes da explicação detalhada.
+- Prévia: ../_previsualizacao-local/Guia-de-Beneficios-Suzano_atualizacao-12.zip.
+- Backup de retorno: ../_seguranca-projetos-suzano/Guia-de-Beneficios-Suzano_2026-12-27_12-antes-destaque-resumos.zip.
