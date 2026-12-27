@@ -11,6 +11,6 @@ Não substituir cópias anteriores. Os ZIPs ficam um nível acima, em `../_segur
 
 ## Atualização 27/12/2026
 
-- Commit: `edc599d` — aviso de independência integrado ao cabeçalho, texto introdutório movido ao fim, movimentos de interface simplificados e busca com rolagem direta para a informação encontrada.
+- Commits: `edc599d`, `bd2a0ac` — aviso de independência integrado ao cabeçalho, texto introdutório movido ao fim, movimentos de interface simplificados com respeito à preferência por movimento reduzido e busca com rolagem direta para a informação encontrada.
 - Ponto de retorno: backup G03 acima.
 - Validação: `node --check assets/js/acessibilidade.js`; `py -3.15 scripts/validar.py` (21 benefícios); `git diff --check`.
