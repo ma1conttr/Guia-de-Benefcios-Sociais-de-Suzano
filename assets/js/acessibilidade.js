@@ -50,8 +50,8 @@
     ['Sou uma pessoa com deficiência', ['bpc', 'proteção à pessoa idosa e à pessoa com deficiência']],
     ['Estou grávida ou tenho filhos', ['benefícios eventuais', 'bolsa família', 'pé-de-meia']],
     ['Estou sem trabalho', ['cadastro único', 'bolsa família', 'auxílio por incapacidade']],
-    ['Preciso de alimentos', ['apoio alimentar']],
-    ['Preciso de ajuda com moradia', ['minha casa, minha vida']],
+    ['Preciso de alimentos', ['alimentos e segurança alimentar']],
+    ['Preciso de ajuda com moradia', ['minha casa, minha vida', 'habitação social e aluguel social']],
     ['Estou passando por violência', ['creas']],
     ['A conta de luz está difícil de pagar', ['tarifa social de energia elétrica']],
   ];
@@ -98,24 +98,7 @@
     const resumo = document.createElement('summary');
     const nome = secao.id === 'municipais' ? 'benefícios e serviços de Suzano' : 'programas federais';
     resumo.append(document.createTextNode(`Ver ${nome} (${quantidade})`));
-    detalhes.dataset.listaCompleta = 'false';
-    const mostrarCategoria = document.createElement('button');
-    mostrarCategoria.type = 'button';
-    mostrarCategoria.className = 'ver-todos-grupo';
-    mostrarCategoria.hidden = true;
-    mostrarCategoria.textContent = `Mostrar todos os ${quantidade} ${nome}`;
-    mostrarCategoria.addEventListener('click', () => {
-      const mostrarTudo = detalhes.dataset.listaCompleta !== 'true';
-      if (campo.value || termosDaSituacao.length) {
-        campo.value = '';
-        termosDaSituacao = [];
-      }
-      detalhes.dataset.listaCompleta = String(mostrarTudo);
-      atualizar();
-      detalhes.open = true;
-      mostrarCategoria.focus({ preventScroll: true });
-    });
-    detalhes.append(resumo, cards, mostrarCategoria);
+    detalhes.append(resumo, cards);
     secao.append(detalhes);
     return detalhes;
   }).filter(Boolean);
@@ -126,43 +109,21 @@
     [/\b(conta de luz|energia cara|luz cara)\b/, ['tarifa social de energia elétrica']],
     [/\b(auxilio doenca|auxilio-doenca)\b/, ['auxílio por incapacidade temporária']],
     [/\b(enterro|funeral|morte na familia|falecimento)\b/, ['benefícios eventuais']],
-    [/\b(fome|sem comida|falta de comida)\b/, ['apoio alimentar']],
-    [/\b(casa propria|preciso de moradia|moradia)\b/, ['minha casa, minha vida']],
+    [/\b(fome|sem comida|falta de comida)\b/, ['alimentos e segurança alimentar']],
+    [/\b(casa propria|preciso de moradia|moradia)\b/, ['minha casa, minha vida', 'habitação social e aluguel social']],
   ];
 
   const cartoes = secoes.flatMap((secao) => [...secao.querySelectorAll('.card')]);
-  const resumosSimples = new Map([
-    ['Benefícios eventuais', 'A prefeitura pode oferecer ajuda temporária por nascimento, morte na família ou situação inesperada. A equipe avalia cada caso.'],
-    ['Apoio alimentar', 'Há ações de alimentação, mas a oferta varia. A equipe social informa o que existe na sua região.'],
-    ['CRAS e Cadastro Único', 'No CRAS, você pode receber orientação e ajuda para acessar serviços e atualizar o Cadastro Único.'],
-    ['PAIF', 'Acompanhamento do CRAS para apoiar famílias que passam por dificuldades e fortalecer os vínculos familiares.'],
-    ['CREAS', 'Atendimento para pessoas e famílias que enfrentam violência ou outros problemas graves. A equipe orienta e encaminha.'],
-    ['Convivência, abordagem e acolhimento', 'Há grupos de convivência, abordagem social e acolhimento temporário. A equipe ajuda a encontrar o serviço adequado.'],
-    ['Proteção à pessoa idosa e à pessoa com deficiência', 'CRAS e CREAS podem orientar pessoas idosas e pessoas com deficiência e indicar outros serviços.'],
-    ['Bolsa Família', 'Ajuda mensal para famílias que atendem aos critérios do programa. O Cadastro Único é usado na análise, mas não garante o benefício.'],
-    ['BPC (LOAS)', 'Ajuda mensal para algumas pessoas idosas ou com deficiência que atendem às regras de renda. O INSS analisa o pedido.'],
-    ['Gás do Povo', 'Ajuda para famílias selecionadas terem acesso ao botijão de gás. Estar no Cadastro Único não garante a seleção.'],
-    ['Tarifa Social de Energia Elétrica', 'Pode reduzir a conta de luz de famílias que atendem às regras. Confira se o desconto aparece na conta.'],
-    ['Minha Casa, Minha Vida', 'Pode ajudar na compra ou no financiamento de uma moradia. As opções dependem da renda, das regras e das vagas.'],
-    ['Pé-de-Meia', 'Incentivo em dinheiro para estudantes do ensino médio público que atendem às regras do programa.'],
-    ['Carteira da Pessoa Idosa', 'Ajuda pessoas com 60 anos ou mais e baixa renda a pedir vaga gratuita ou desconto em viagens entre estados.'],
-    ['Bolsa Verde', 'Apoio para famílias elegíveis que ajudam a conservar o meio ambiente em áreas atendidas pelo programa.'],
-    ['Cadastro Único (CadÚnico)', 'Cadastro com informações da família, usado para avaliar acesso a vários programas. Fazer o cadastro não libera benefício automaticamente.'],
-    ['Seguro-Defeso', 'Pagamento temporário para pescadores artesanais durante o período em que a pesca é proibida, se atenderem aos critérios.'],
-    ['Auxílio por incapacidade temporária (auxílio-doença)', 'Benefício do INSS para a pessoa segurada que fica temporariamente sem poder trabalhar e cumpre os requisitos.'],
-    ['Auxílio-acidente', 'Benefício do INSS que pode ajudar quem ficou com uma sequela permanente de acidente que reduz a capacidade para trabalhar.'],
-  ]);
   cartoes.forEach((cartao) => {
     const titulo = cartao.querySelector(':scope > h3');
-    const descricao = cartao.querySelector(':scope > p:not(.example)');
-    const texto = (descricao?.textContent || 'Consulte as informações e a fonte oficial.').trim();
-    const nome = titulo?.childNodes[0]?.textContent?.trim();
-    const primeiraFrase = resumosSimples.get(nome) || texto.match(/^.*?[.!?](?=\s|$)/s)?.[0] || texto;
-    const previa = document.createElement('p');
-    previa.className = 'card-preview';
-    previa.append(document.createElement('strong'));
-    previa.firstElementChild.textContent = 'Em resumo: ';
-    previa.append(document.createTextNode(primeiraFrase));
+    if (!titulo) return;
+    const detalhe = document.createElement('details');
+    detalhe.className = 'card-disclosure';
+    const abrir = document.createElement('summary');
+    abrir.className = 'card-title-summary';
+    abrir.append(...titulo.childNodes);
+    detalhe.append(abrir);
+    [...cartao.childNodes].filter((no) => no !== titulo).forEach((no) => detalhe.append(no));
 
     const voltar = document.createElement('button');
     voltar.type = 'button';
@@ -173,22 +134,13 @@
       busca.scrollIntoView({ behavior: 'auto', block: 'start' });
       campo.focus({ preventScroll: true });
     });
-
-    const completo = document.createElement('details');
-    completo.className = 'card-completo';
-    const abrir = document.createElement('summary');
-    abrir.textContent = 'Ler explicação completa';
-    const conteudo = document.createDocumentFragment();
-    [...cartao.childNodes].forEach((no) => { if (no !== titulo) conteudo.append(no); });
-    completo.append(abrir, conteudo);
-    cartao.replaceChildren(titulo, previa, voltar, completo);
+    cartao.replaceChildren(detalhe, voltar);
   });
-
   function irParaResultado() {
     requestAnimationFrame(() => {
       const primeiro = cartoes.find((cartao) => !cartao.hidden);
       if (!primeiro) return;
-      const alvo = primeiro.querySelector('h3') || primeiro;
+      const alvo = primeiro.querySelector('.card-title-summary') || primeiro;
       alvo.setAttribute('tabindex', '-1');
       const topo = alvo.getBoundingClientRect().top + window.scrollY - 16;
       window.scrollTo({ top: Math.max(0, topo), behavior: 'auto' });
@@ -208,17 +160,11 @@
       cartoesDoGrupo.forEach((cartao, indice) => {
         const texto = normalizar(cartao.textContent);
         const corresponde = !validos.length || validos.some((item) => texto.includes(item));
-        const listaCompleta = grupo.dataset.listaCompleta === 'true';
-        cartao.hidden = validos.length ? !corresponde : !listaCompleta && indice >= 1;
+        cartao.hidden = validos.length ? !corresponde : false;
         cartao.querySelector('.voltar-busca').hidden = !validos.length || !corresponde;
         if (validos.length && corresponde) encontrados += 1;
       });
       const encontradosNoGrupo = cartoesDoGrupo.filter((cartao) => !cartao.hidden).length;
-      const mostrarCategoria = grupo.querySelector('.ver-todos-grupo');
-      mostrarCategoria.hidden = cartoesDoGrupo.length <= 3 || validos.length > 0 && !encontradosNoGrupo;
-      mostrarCategoria.textContent = grupo.dataset.listaCompleta === 'true'
-        ? 'Mostrar só o primeiro'
-        : `Mostrar todos os ${cartoesDoGrupo.length} ${grupo.closest('.section').id === 'municipais' ? 'benefícios e serviços de Suzano' : 'programas federais'}`;
     });
     limpar.hidden = !campo.value;
     if (!validos.length) resultado.textContent = 'Escolha uma situação ou pesquise uma palavra.';

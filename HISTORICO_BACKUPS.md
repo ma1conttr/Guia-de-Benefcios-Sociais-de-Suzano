@@ -41,3 +41,9 @@ Não substituir cópias anteriores. Os ZIPs ficam um nível acima, em `../_segur
 - Atualiza o cartão de apoio alimentar com o Programa Municipal de Aquisição de Alimentos e o Banco de Alimentos. A Prefeitura informou em 2026 atendimento de 2.750 famílias por meio de 28 entidades; o texto esclarece que não há pedido individual que garanta cesta ou entrega direta.
 - A lista municipal agora apresenta 10 cartões de benefícios e serviços locais, incluindo os novos itens PlayPet, Passe Livre Estudantil e Habitação Social/Aluguel Social. O Passe Livre aponta para o portal semestral para evitar datas vencidas.
 - Pesquisa baseada na Carta de Serviços e páginas da Prefeitura de Suzano. Renda Cidadã e Amigo do Idoso aparecem na Carta de Serviços, mas não encontrei confirmação atual de inscrições ativas; não são apresentados como benefício com ingresso aberto.
+## Correção de cartões — 27/12/2026
+
+- Cada categoria agora mostra todos os nomes assim que é aberta. O texto, exemplo e link de cada cartão aparecem ao tocar no respectivo nome.
+- Foram removidos o resumo “null” e o botão intermediário de mostrar todos; a categoria inicial continua recolhida para manter a tela leve.
+- A pesquisa filtra a lista e mantém o botão “Voltar à busca” nos resultados.
+- Cache da acessibilidade atualizado para v11.
