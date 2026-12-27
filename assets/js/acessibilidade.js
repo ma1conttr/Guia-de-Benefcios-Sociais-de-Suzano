@@ -3,7 +3,7 @@
   const secoes = ['federais', 'municipais'].map((id) => document.getElementById(id)).filter(Boolean);
   if (!principal || secoes.length !== 2) return;
 
-  const normalizar = (texto) => (texto || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  const normalizar = (texto) => (texto || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   const busca = document.createElement('section');
   busca.className = 'busca-assistida';
   busca.setAttribute('aria-labelledby', 'busca-assistida-titulo');
@@ -62,7 +62,7 @@
       termosDaSituacao = termos.map(normalizar);
       campo.value = texto;
       atualizar();
-      campo.focus();
+      irParaResultado();
     });
     situacoes.append(botao);
   });
@@ -105,6 +105,15 @@
   ];
 
   const cartoes = secoes.flatMap((secao) => [...secao.querySelectorAll('.card')]);
+  function irParaResultado() {
+    const primeiro = cartoes.find((cartao) => !cartao.hidden);
+    if (!primeiro) return;
+    const alvo = primeiro.querySelector('h3') || primeiro;
+    alvo.setAttribute('tabindex', '-1');
+    alvo.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+    alvo.focus({ preventScroll: true });
+  }
+
   function atualizar() {
     const termo = normalizar(campo.value);
     const termos = [termo, ...termosDaSituacao];
@@ -124,7 +133,7 @@
     else resultado.textContent = `${encontrados} ${encontrados === 1 ? 'informação encontrada' : 'informações encontradas'}. Confira os detalhes e a fonte oficial.`;
   }
 
-  form.addEventListener('submit', (evento) => { evento.preventDefault(); campo.blur(); });
+  form.addEventListener('submit', (evento) => { evento.preventDefault(); campo.blur(); irParaResultado(); });
   campo.addEventListener('input', () => { termosDaSituacao = []; atualizar(); });
   limpar.addEventListener('click', () => { campo.value = ''; termosDaSituacao = []; atualizar(); campo.focus(); });
   atualizar();

@@ -14,7 +14,7 @@ O site pode ser aberto no celular ou computador. Dentro de cada informação, co
 - **Previdência:** auxílio por incapacidade temporária (antigo auxílio-doença) e auxílio-acidente.
 - **Serviços municipais:** orientações sobre CRAS, PAIF, CREAS, convivência, abordagem social, acolhimento e atendimentos especializados.
 - **Orientações:** diferença entre programas federais e serviços municipais e caminhos para buscar atendimento.
-- **Busca guiada:** procure pelo nome do benefício ou escolha uma situação (por exemplo, pessoa idosa, deficiência, desemprego ou dificuldade com alimentação) para encontrar orientações relacionadas. Os grupos de conteúdo começam recolhidos e podem ser abertos conforme a necessidade.
+- **Busca guiada:** procure pelo nome do benefício ou escolha uma situação (por exemplo, pessoa idosa, deficiência, desemprego ou dificuldade com alimentação) para encontrar orientações relacionadas. Os grupos começam recolhidos; ao confirmar a busca, a página abre a categoria e rola até a informação encontrada.
 
 Os critérios podem mudar. A concessão dos benefícios federais é feita pelo órgão responsável por cada programa; a rede municipal pode orientar, cadastrar ou encaminhar conforme o serviço.
 
