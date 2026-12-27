@@ -27,3 +27,11 @@ Não substituir cópias anteriores. Os ZIPs ficam um nível acima, em `../_segur
 - Verificação: 21 benefícios válidos; workflow “Publicar site” executado com sucesso; ícone carregado no site público.
 - ZIP da prévia: `../_previsualizacao-local/Guia-de-Beneficios-Suzano_atualizacao-04.zip`.
 - Atualizações enviadas ao branch `main` do GitHub.
+
+| G08 | 27/12/2026 | `main` | `bae37da` | `Guia-de-Benefcios-Sociais-de-Suzano_2026-12-27_08-antes-icone-aba.zip` | Estado anterior ao novo favicon e à abertura progressiva dos cartões. |
+
+## Atualização 27/12/2026 — leitura progressiva
+
+- Commit 87f76b2: benefícios passam a abrir ao tocar no próprio nome; as seções 3 e 4 ficam recolhidas e a identificação do ícone da aba usa nova versão de cache.
+- Ampliação em preparação: inclusão pesquisada do PlayPet, Passe Livre Estudantil e Habitação Social/Aluguel Social, com links municipais e aviso sobre divergência de endereço do PlayPet.
+- Ponto de retorno anterior: G08.
