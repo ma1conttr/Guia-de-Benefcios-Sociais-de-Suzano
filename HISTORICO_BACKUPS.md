@@ -8,9 +8,22 @@ Não substituir cópias anteriores. Os ZIPs ficam um nível acima, em `../_segur
 | G01 | 27/12/2026 | `codex/diagnostico-inicial` | `4118cdb` | `Guia-de-Benefcios-Sociais-de-Suzano_2026-12-27_01-antes-controle-marcadores.zip` | Estado anterior à atualização de mapa pareada. |
 | G02 | 27/12/2026 | `codex/diagnostico-inicial` | `24c88eb` | `Guia-de-Benefcios-Sociais-de-Suzano_2026-12-27_02-antes-reformulacao-acessivel.zip` | Estado anterior à busca guiada e aos grupos recolhíveis. |
 | G03 | 27/12/2026 | `codex/diagnostico-inicial` | `967b1a5` | `Guia-de-Benefcios-Sociais-de-Suzano_2026-12-27_03-antes-ajustes-visuais-selecao.zip` | Estado anterior à mudança do aviso, da posição do texto introdutório e da navegação direta até resultados. |
+| G04 | 27/12/2026 | `codex/diagnostico-inicial` | `e1fa158` | `Guia-de-Benefcios-Sociais-de-Suzano_2026-12-27_04-antes-ordem-guia-e-retorno.zip` | Estado anterior à nova ordem da página e ao retorno da busca. |
+| G05 | 27/12/2026 | `codex/diagnostico-inicial` | `6c17144` | `Guia-de-Benefcios-Sociais-de-Suzano_2026-12-27_05-antes-ajuste-guia-tema.zip` | Estado anterior aos ajustes visuais do guia. |
+| G06 | 27/12/2026 | `codex/diagnostico-inicial` | `62a9ebf` | `Guia-de-Benefcios-Sociais-de-Suzano_2026-12-27_06-antes-cartoes-resumidos.zip` | Estado anterior aos cartões resumidos e à busca mais acessível. |
+| G07 | 27/12/2026 | `main` | `2ca3b58` | `Guia-de-Benefcios-Sociais-de-Suzano_2026-12-27_07-antes-corrigir-icone.zip` | Estado anterior à correção do pacote de publicação do ícone. |
 
 ## Atualização 27/12/2026
 
 - Commits: `edc599d`, `bd2a0ac` — aviso de independência integrado ao cabeçalho, texto introdutório movido ao fim, movimentos de interface simplificados com respeito à preferência por movimento reduzido e busca com rolagem direta para a informação encontrada.
 - Ponto de retorno: backup G03 acima.
 - Validação: `node --check assets/js/acessibilidade.js`; `py -3.15 scripts/validar.py` (21 benefícios); `git diff --check`.
+
+## Atualizações publicadas em 27/12/2026
+
+- Commit `2ca3b58`: identidade do livro, azul municipal, resumos em linguagem simples, explicações recolhidas, abertura de um cartão por categoria e retorno à busca.
+- Commit `35f7547`: inclui o SVG do livro no artefato do GitHub Pages. O workflow anterior copiava HTML, `assets` e `dados`, deixando o SVG na raiz de fora.
+- Ponto de retorno imediatamente anterior ao reparo do ícone: backup G07.
+- Verificação: 21 benefícios válidos; workflow “Publicar site” executado com sucesso; ícone carregado no site público.
+- ZIP da prévia: `../_previsualizacao-local/Guia-de-Beneficios-Suzano_atualizacao-04.zip`.
+- Atualizações enviadas ao branch `main` do GitHub.
