@@ -1,6 +1,6 @@
 (() => {
   const principal = document.querySelector('main');
-  const secoes = ['federais', 'municipais'].map((id) => document.getElementById(id)).filter(Boolean);
+  const secoes = ['municipais', 'federais'].map((id) => document.getElementById(id)).filter(Boolean);
   if (!principal || secoes.length !== 2) return;
 
   const normalizar = (texto) => (texto || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
@@ -9,7 +9,7 @@
   busca.setAttribute('aria-labelledby', 'busca-assistida-titulo');
   const titulo = document.createElement('h2');
   titulo.id = 'busca-assistida-titulo';
-  titulo.textContent = 'Encontre uma orientação';
+  titulo.textContent = 'Encontre o que você procura';
   const explicacao = document.createElement('p');
   explicacao.textContent = 'Pesquise pelo nome do benefício ou escreva o que está acontecendo. Você também pode escolher uma situação abaixo.';
 
@@ -35,12 +35,15 @@
   linha.append(campo, limpar);
   form.append(label, linha);
 
-  const situacoesTitulo = document.createElement('h3');
-  situacoesTitulo.textContent = 'Qual é a sua situação?';
+  const painelSituacoes = document.createElement('details');
+  painelSituacoes.className = 'situacoes-recolhiveis';
+  const situacoesResumo = document.createElement('summary');
+  situacoesResumo.textContent = 'Buscar por situação (opcional)';
   const situacoes = document.createElement('div');
   situacoes.className = 'situacoes';
   situacoes.setAttribute('role', 'group');
   situacoes.setAttribute('aria-label', 'Escolha uma situação para encontrar orientações');
+  painelSituacoes.append(situacoesResumo, situacoes);
   const opcoes = [
     ['Minha família tem baixa renda', ['bolsa família', 'cadastro único', 'bpc', 'tarifa social']],
     ['Sou uma pessoa idosa', ['bpc', 'carteira da pessoa idosa', 'proteção à pessoa idosa']],
@@ -62,6 +65,7 @@
       termosDaSituacao = termos.map(normalizar);
       campo.value = texto;
       atualizar();
+      painelSituacoes.open = false;
       irParaResultado();
     });
     situacoes.append(botao);
@@ -76,10 +80,14 @@
   resultado.setAttribute('role', 'status');
   resultado.setAttribute('aria-live', 'polite');
   resultado.textContent = 'Escolha uma situação ou pesquise uma palavra.';
-  busca.append(titulo, explicacao, form, situacoesTitulo, situacoes, resultado, aviso);
+  busca.append(titulo, explicacao, form, painelSituacoes, resultado, aviso);
 
   const toc = principal.querySelector('.toc');
-  principal.insertBefore(busca, toc || secoes[0]);
+  toc?.remove();
+  const municipal = principal.querySelector('#municipais');
+  const federal = principal.querySelector('#federais');
+  if (municipal && federal) federal.before(municipal);
+  principal.insertBefore(busca, principal.querySelector('#papel') || secoes[1].nextSibling);
 
   const grupos = secoes.map((secao) => {
     const cards = secao.querySelector('.cards');
@@ -88,7 +96,8 @@
     const detalhes = document.createElement('details');
     detalhes.className = 'grupo-beneficios';
     const resumo = document.createElement('summary');
-    resumo.append(document.createTextNode(`Ver informações (${quantidade})`));
+    const nome = secao.id === 'municipais' ? 'benefícios e serviços de Suzano' : 'programas federais';
+    resumo.append(document.createTextNode(`Ver ${nome} (${quantidade})`));
     detalhes.append(resumo, cards);
     secao.append(detalhes);
     return detalhes;
