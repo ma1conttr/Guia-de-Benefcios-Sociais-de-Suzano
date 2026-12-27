@@ -177,4 +177,31 @@
   campo.addEventListener('input', () => { termosDaSituacao = []; if (!campo.value) grupos.forEach((grupo) => { grupo.dataset.listaCompleta = 'false'; }); atualizar(); });
   limpar.addEventListener('click', () => { campo.value = ''; termosDaSituacao = []; grupos.forEach((grupo) => { grupo.dataset.listaCompleta = 'false'; }); atualizar(); campo.focus(); });
   atualizar();
+
+  const diminuirFonte = document.querySelector('#font-decrease');
+  const aumentarFonte = document.querySelector('#font-increase');
+    const estadoFonte = document.querySelector('#font-size-status');
+  if (diminuirFonte && aumentarFonte) {
+    const chaveFonte = 'tamanho-texto-guia-suzano';
+    const tamanhoSalvo = Number(localStorage.getItem(chaveFonte));
+    let tamanhoFonte = Number.isFinite(tamanhoSalvo) && tamanhoSalvo >= 18 && tamanhoSalvo <= 28
+      ? tamanhoSalvo
+      : 20;
+    function aplicarTamanhoFonte(salvar = false) {
+      document.documentElement.style.setProperty('--reader-root-font-size', `${tamanhoFonte * 0.8}px`);
+      if (estadoFonte) estadoFonte.textContent = `Texto em ${tamanhoFonte} pixels`;
+      diminuirFonte.disabled = tamanhoFonte <= 18;
+      aumentarFonte.disabled = tamanhoFonte >= 28;
+      if (salvar) localStorage.setItem(chaveFonte, String(tamanhoFonte));
+    }
+    diminuirFonte.addEventListener('click', () => {
+      tamanhoFonte = Math.max(18, tamanhoFonte - 2);
+      aplicarTamanhoFonte(true);
+    });
+    aumentarFonte.addEventListener('click', () => {
+      tamanhoFonte = Math.min(28, tamanhoFonte + 2);
+      aplicarTamanhoFonte(true);
+    });
+    aplicarTamanhoFonte();
+  }
 })();
